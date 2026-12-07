@@ -46,7 +46,7 @@ LLM에 툴을 붙여서 실제로 일하는 서비스를 만드는 AI Engineer�
 <br>
  
 ## 📚 지금 공부하는 것
-- **Elasticsearch**: LLM 서비스에 붙일 검색(RAG) 쪽을 이해하려고
+- **Elasticsearch**: LLM 서비스에 붙일 검색(RAG) 쪽을 이해하려고 공부중입니다.
 - **Java 알고리즘**: 코딩 테스트 준비
  
 <br>

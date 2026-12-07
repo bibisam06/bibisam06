@@ -40,8 +40,8 @@ LLM에 툴을 붙여서 실제로 일하는 서비스를 만드는 AI Engineer�
 <br>
  
 ## 🏆 그 외
-- **[블레이버스 MVP해커톤] 대상수상**: 헤어 상담 예약 서비스 ([레포](https://github.com/bibisam06/BE)) · ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
-- **라즈베리파이 자율주행 RC카**: 카메라 차선 인식, 초음파 장애물 회피 ([레포](https://github.com/bibisam06/tabby-autodrive-lab)) · ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+- **[블레이버스 MVP해커톤] 대상수상**: 헤어 상담 예약 서비스 ([🔗](https://github.com/bibisam06/BE)) · ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
+- **라즈베리파이 자율주행 RC카**: 카메라 차선 인식, 초음파 장애물 회피 ([🔗](https://github.com/bibisam06/tabby-autodrive-lab)) · ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
  
 <br>
  
